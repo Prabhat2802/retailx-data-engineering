@@ -9,12 +9,22 @@ from pyathena import connect
 
 load_dotenv()
 
-st.set_page_config(page_title="RETAILX | Sales Intelligence", page_icon="📊", layout="wide")
+st.set_page_config(
+    page_title="RETAILX | Sales Intelligence",
+    page_icon="📊",
+    layout="wide"
+)
 
-REGION = os.getenv("AWS_DEFAULT_REGION", "ap-southeast-2")
-DATABASE = os.getenv("ATHENA_DATABASE", "retailx_db")
-WORKGROUP = os.getenv("ATHENA_WORKGROUP", "primary")
-STAGING_DIR = os.getenv("ATHENA_S3_STAGING_DIR", "")
+def get_setting(key, default=""):
+    try:
+        return st.secrets.get(key, os.getenv(key, default))
+    except Exception:
+        return os.getenv(key, default)
+
+REGION = get_setting("AWS_DEFAULT_REGION", "ap-southeast-2")
+DATABASE = get_setting("ATHENA_DATABASE", "retailx_db")
+WORKGROUP = get_setting("ATHENA_WORKGROUP", "primary")
+STAGING_DIR = get_setting("ATHENA_S3_STAGING_DIR")
 
 st.title("RETAILX | Sales Intelligence")
 st.caption("Interactive sales analytics powered by Amazon Athena")
