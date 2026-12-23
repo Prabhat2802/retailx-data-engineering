@@ -1,178 +1,294 @@
+# RETAILX — Enterprise Retail Data Engineering & Sales Intelligence
 
-# RETAILX – Enterprise Data Engineering
+<p align="center">
 
-## Project Overview
+**An end-to-end retail data engineering project using Python, PySpark, Amazon S3, AWS Glue, Amazon Athena and Streamlit.**
 
-RETAILX is an enterprise-style retail data engineering project focused on ingesting, profiling, validating, transforming, and analyzing retail datasets.
+[Live Dashboard](https://retailx-sales-intelligence.streamlit.app/) · [GitHub Repository](https://github.com/Prabhat2802/retailx-data-engineering)
 
-The project uses sales, customer, product, store, supplier, inventory, and customer activity data.
+</p>
+
+---
+
+## Overview
+
+RETAILX is an enterprise-style retail data engineering project designed to ingest, validate, transform, curate and analyze retail datasets from multiple business domains.
+
+The project demonstrates a cloud-based data lake and analytics workflow using AWS services, distributed data processing with PySpark, SQL-based data quality controls, and an interactive Streamlit dashboard powered by Amazon Athena.
+
+### Live Application
+
+**[Open RETAILX Sales Intelligence Dashboard](https://retailx-sales-intelligence.streamlit.app/)**
+
+The dashboard connects to Amazon Athena and presents sales KPIs, revenue trends, category performance and channel analytics.
+
+---
+
+## Architecture
+
+```mermaid
+flowchart TD
+    A[Retail Source Data<br/>CSV and JSONL] --> B[Amazon S3<br/>Raw Data Lake]
+    B --> C[AWS Glue Crawlers]
+    C --> D[Glue Data Catalog]
+    D --> E[Amazon Athena]
+    E --> F[Data Cleaning and Validation]
+    F --> G[Curated Parquet Data<br/>Snappy Compression]
+    G --> H[Athena Analytics Queries]
+    H --> I[Streamlit Dashboard]
+    J[Python and PySpark] --> K[Customer Activity Transformation]
+    K --> L[Processed JSONL Output]
+```
+
+### Data Pipeline
+
+1. **Ingestion:** Source datasets are uploaded to Amazon S3.
+2. **Cataloging:** AWS Glue crawlers discover schemas and register tables.
+3. **Profiling:** Python and Pandas are used for dataset profiling and quality analysis.
+4. **Transformation:** Athena SQL removes duplicate transactions and invalid records.
+5. **Curation:** Cleaned data is stored in Parquet format with Snappy compression.
+6. **Analytics:** Athena executes business intelligence queries.
+7. **Visualization:** Streamlit displays interactive sales analytics.
+
+---
 
 ## Technology Stack
 
-- **Programming:** Python, Pandas
-- **Database:** Oracle SQL, PL/SQL
-- **Big Data:** PySpark
-- **Cloud:** AWS S3, AWS Glue, AWS Athena, AWS Lambda
-- **Monitoring:** Amazon CloudWatch
-- **Version Control:** Git, GitHub
-
-## Project Architecture
-
-Raw Data → Data Profiling → Data Quality Validation → Oracle Staging → Data Warehouse → Analytics
-
-PySpark supports nested customer activity data transformation. AWS integration is planned.
-
-## Project Modules
-
-1. Dataset Inventory and Profiling
-2. Data Quality Checks
-3. Oracle Raw and Staging Foundation
-4. Data Validation and Quarantine
-5. Data Warehouse and SQL Analytics
-6. PySpark Customer Activity Transformation
-7. AWS Cloud Integration
-8. Monitoring and Reliability
-9. Automated Testing
-
-## Current Implementation Status
-
-| Component | Status |
+| Category | Technologies |
 |---|---|
-| Dataset inventory | Completed |
-| Data profiling reports | Completed |
-| Data quality checks | Completed |
-| GitHub repository setup | Completed |
-| Oracle raw/staging/audit table foundation | Completed |
-| Oracle validation procedure | Created; testing pending |
-| End-to-end Oracle pipeline | Pending |
-| PySpark nested JSON transformation | Completed |
-| AWS cloud integration | Pending |
-| Advanced SQL analytics | Pending |
-| Automated testing | Pending |
+| Programming | Python |
+| Data Processing | Pandas, PySpark |
+| Cloud Storage | Amazon S3 |
+| Data Catalog | AWS Glue |
+| Query Engine | Amazon Athena |
+| Data Format | CSV, JSONL, Parquet |
+| Analytics | SQL |
+| Dashboard | Streamlit, Plotly |
+| Database Foundation | Oracle SQL, PL/SQL |
+| Version Control | Git, GitHub |
+
+---
+
+## Dataset & Data Quality
+
+The project uses retail datasets covering sales, customers, products, stores, suppliers, inventory movements and customer activity.
+
+### Sales Data Quality Results
+
+| Metric | Result |
+|---|---:|
+| Raw sales records | 300,500 |
+| Final curated records | 299,254 |
+| Duplicate transaction excess rows removed | 500 |
+| Invalid timestamps in final dataset | 0 |
+| Product reference records | 1,200 |
+
+The final sales dataset is deduplicated and filtered for valid quantities, prices, discounts and timestamps.
+
+---
+
+## Business Intelligence
+
+The curated sales dataset supports the following business analysis:
+
+- Revenue by product category.
+- Sales performance by channel.
+- Monthly revenue analysis.
+- Average order value.
+- Customer and transaction KPIs.
+- Product performance analysis.
+
+### Key Findings
+
+| Business Metric | Finding |
+|---|---|
+| Highest revenue category | Electronics |
+| Highest transaction volume channel | Store |
+| Highest average order value | Mobile |
+| Reporting period | October 2026 |
+| Total curated transactions | 299,254 |
+| Total curated revenue | 2.143 billion |
+
+---
+
+## Streamlit Dashboard
+
+**[Launch Live Dashboard](https://retailx-sales-intelligence.streamlit.app/)**
+
+The dashboard uses PyAthena to query Amazon Athena and Plotly/Streamlit to present the results.
+
+Features include:
+- Sales performance KPIs.
+- Revenue and category analysis.
+- Channel performance.
+- Interactive visualizations.
+- Live querying of curated Athena tables.
+
+---
 
 ## PySpark Transformation
 
-The customer activity JSONL dataset contains nested device and context fields.
+The customer activity dataset contains nested JSONL records.
 
-The PySpark script:
-- Reads the JSONL source data.
-- Flattens nested device and context fields.
-- Converts event timestamps into timestamp and date columns.
-- Writes transformed records to JSONL output.
+The PySpark transformation:
+- Reads nested customer activity events.
+- Flattens device and context fields.
+- Extracts event timestamp information.
+- Writes transformed records as JSONL.
 
-Run:
+**Previously validated execution:** 20,000 input records processed into 20,000 output records.
 
-```powershell
+Run locally:
+
+```bash
 python src/pyspark/transform_customer_activity.py
 ```
 
-The current local execution successfully processed 20,000 input records and produced 20,000 output records.
-
-## Python Profiling
-
-Activate the virtual environment:
-
-```powershell
-.\venv\Scripts\Activate.ps1
-```
-
-Install dependencies:
-
-```powershell
-pip install -r requirements.txt
-```
-
-Run profiling scripts:
-
-```powershell
-python src/profiling/profile_inventory.py
-python src/profiling/profile_quality.py
-```
-
-## Oracle Foundation
-
-Oracle objects created in the RETAILX workspace include:
-
-- `RETAILX_RAW_SALES`
-- `RETAILX_REJECTS`
-- `RETAILX_STG_SALES`
-- `RETAILX_BATCH_AUDIT`
-
-A validation procedure has been created. End-to-end loading, reconciliation, and warehouse implementation remain in progress.
-
-Setup SQL is available under `sql/staging/`.
+---
 
 ## Repository Structure
 
 ```text
 retailx-data-engineering/
+│
 ├── aws/
 ├── data/
-│   ├── raw/
-│   ├── processed/
-│   └── quarantine/
 ├── docs/
-├── evidence/
-├── logs/
 ├── reports/
 ├── sql/
+│   ├── athena/
 │   ├── raw/
 │   ├── staging/
 │   ├── warehouse/
 │   └── analytics/
+│
 ├── src/
 │   ├── profiling/
 │   ├── ingestion/
 │   ├── validation/
 │   └── pyspark/
+│
 ├── tests/
-├── README.md
+├── app.py
 ├── requirements.txt
-└── .gitignore
+├── .env.example
+├── .gitignore
+└── README.md
 ```
+
+---
+
+## Run Locally
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Prabhat2802/retailx-data-engineering.git
+cd retailx-data-engineering
+```
+
+### 2. Create and activate a virtual environment
+
+```bash
+python -m venv venv
+```
+
+Windows:
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+### 3. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Configure Athena
+
+Copy `.env.example` to `.env` and configure:
+
+```env
+AWS_DEFAULT_REGION=ap-southeast-2
+ATHENA_DATABASE=retailx_db
+ATHENA_WORKGROUP=primary
+ATHENA_S3_STAGING_DIR=s3://YOUR-BUCKET/athena-results/
+```
+
+Configure AWS credentials using a local AWS CLI profile or another supported AWS credential provider.
+
+### 5. Launch the dashboard
+
+```bash
+streamlit run app.py
+```
+
+The AWS identity used by the application needs appropriate Athena, Glue Catalog and S3 permissions.
+
+For Streamlit Community Cloud, configure the equivalent settings and AWS credentials using the app's Secrets settings. Never commit `.env` or AWS credentials to GitHub.
+
+---
+
+## Oracle Data Warehouse Foundation
+
+The Oracle APEX implementation includes foundational objects for:
+
+- Raw sales data.
+- Staging sales data.
+- Rejected records.
+- Batch audit tracking.
+- Date, product, customer and store dimensions.
+- Sales fact table.
+- Product source and SCD Type 2 loading procedure.
+
+**Implementation note:** Oracle validation and product-loading procedures have been created, but end-to-end ingestion, reconciliation, dimension/fact population and full testing remain unfinished. These components should not be considered production-ready.
+
+---
+
+## Implementation Status
+
+| Component | Status |
+|---|---|
+| Dataset inventory and profiling | Completed |
+| Python data quality analysis | Completed |
+| PySpark customer activity transformation | Completed |
+| Amazon S3 raw data lake | Completed |
+| AWS Glue crawlers and catalog | Completed |
+| Athena cleaning and Parquet curation | Completed |
+| Athena business analytics | Completed |
+| Streamlit dashboard | Deployed |
+| GitHub repository | Completed |
+| Oracle staging and warehouse foundation | Partially completed |
+| End-to-end Oracle ETL | Pending |
+| Automated end-to-end testing | Pending |
+| AWS monitoring and orchestration | Future enhancement |
+
+---
+
+## Future Enhancements
+
+- Automate ingestion and transformation workflows.
+- Add scheduled orchestration and monitoring.
+- Expand automated data quality testing.
+- Complete Oracle dimensional warehouse loading.
+- Add incremental processing and change data capture.
+- Improve dashboard filtering and drill-down capabilities.
+
+---
 
 ## Data Privacy
 
-Raw datasets, generated data files, credentials, and environment-specific secrets are excluded from version control where appropriate.
+Raw datasets, local virtual environments, environment files and credentials are excluded from version control where appropriate.
 
-## Project Goal
+AWS credentials must be stored securely and never committed to the repository.
 
-Build a reliable and auditable retail data engineering pipeline with data quality controls, Oracle warehouse modeling, analytical SQL, distributed processing, and cloud integration.
+---
 
 ## Author
 
 **Prabhat Verma**
 
-GitHub: [Prabhat2802](https://github.com/Prabhat2802)
+GitHub: [@Prabhat2802](https://github.com/Prabhat2802)
 
-## AWS Cloud Data Engineering Implementation
-
-### AWS Services
-- Amazon S3 – Raw and curated data storage.
-- AWS Glue – Data catalog and crawlers.
-- Amazon Athena – Serverless SQL analytics.
-- Parquet + Snappy – Curated storage format.
-
-### Data Pipeline
-1. Uploaded source CSV and JSONL files to Amazon S3.
-2. Created Glue database `retailx_db` and crawlers.
-3. Catalogued raw sales and reference datasets.
-4. Cleaned sales data using Athena SQL.
-5. Stored curated data in Parquet format.
-6. Created analytics queries for business insights.
-
-### Data Quality Results
-- Raw sales records: 300,500
-- Final curated sales records: 299,254
-- Duplicate transaction IDs removed.
-- Invalid quantities, prices, discounts and timestamps filtered.
-- Product reference data: 1,200 rows.
-
-### Business Analytics
-- Top revenue category: Electronics
-- Highest transaction volume channel: Store
-- Highest average order value: Mobile
-- October 2026 revenue: 2.143 billion
-
-### Analytics SQL
-See `sql/athena/retailx_analytics.sql`.
+Project: [RETAILX Data Engineering](https://github.com/Prabhat2802/retailx-data-engineering)
