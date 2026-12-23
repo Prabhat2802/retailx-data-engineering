@@ -28,18 +28,11 @@ The dashboard connects to Amazon Athena and presents sales KPIs, revenue trends,
 
 ```mermaid
 flowchart TD
-    A[Retail Source Data<br/>CSV and JSONL] --> B[Amazon S3<br/>Raw Data Lake]
-    B --> C[AWS Glue Crawlers]
-    C --> D[Glue Data Catalog]
-    D --> E[Amazon Athena]
-    E --> F[Data Cleaning and Validation]
-    F --> G[Curated Parquet Data<br/>Snappy Compression]
-    G --> H[Athena Analytics Queries]
-    H --> I[Streamlit Dashboard]
-    J[Python and PySpark] --> K[Customer Activity Transformation]
-    K --> L[Processed JSONL Output]
+    A[Raw Data] --> B[AWS S3]
+    B --> C[AWS Glue]
+    C --> D[Amazon Athena]
+    D --> E[Streamlit Dashboard]
 ```
-
 ### Data Pipeline
 
 1. **Ingestion:** Source datasets are uploaded to Amazon S3.
