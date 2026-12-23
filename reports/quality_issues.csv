@@ -1,0 +1,30 @@
+issue,affected_rows,examples,business_impact
+Duplicate customers business keys,0,[],Can cause ambiguous joins and incorrect reporting.
+Duplicate products business keys,0,[],Can cause ambiguous joins and incorrect reporting.
+Duplicate stores business keys,0,[],Can cause ambiguous joins and incorrect reporting.
+Duplicate suppliers business keys,0,[],Can cause ambiguous joins and incorrect reporting.
+Products referencing unknown suppliers,0,[],Breaks product-to-supplier relationships.
+Malformed sales filename,1,['sales_31-31-2026.csv'],May cause incorrect date-based ingestion or partitioning.
+Missing required value: transaction_id,0,[],Missing values can cause rejected or incomplete transactions.
+Missing required value: transaction_ts,0,[],Missing values can cause rejected or incomplete transactions.
+Missing required value: store_id,0,[],Missing values can cause rejected or incomplete transactions.
+Missing required value: product_id,0,[],Missing values can cause rejected or incomplete transactions.
+Missing required value: quantity,0,[],Missing values can cause rejected or incomplete transactions.
+Missing required value: unit_price,0,[],Missing values can cause rejected or incomplete transactions.
+Missing required value: discount_pct,0,[],Missing values can cause rejected or incomplete transactions.
+Missing required value: payment_method,0,[],Missing values can cause rejected or incomplete transactions.
+Missing required value: channel,0,[],Missing values can cause rejected or incomplete transactions.
+Missing required value: gross_amount,0,[],Missing values can cause rejected or incomplete transactions.
+Missing required value: net_amount,0,[],Missing values can cause rejected or incomplete transactions.
+Duplicate transaction IDs,1000,"['T00022577', 'T00062237', 'T00088873', 'T00113278', 'T00145005']",Can double-count sales if duplicate business events are loaded.
+Invalid quantity,200,"['T00036009', 'T00238938', 'T00259442', 'T00007188', 'T00019623']",Invalid quantities distort sales volume and inventory.
+Invalid unit price,200,"['T00064840', 'T00112888', 'T00262639', 'T00286627', 'T00048070']",Invalid prices distort revenue.
+Discount outside 0-to-1 range,200,"['T00061672', 'T00128755', 'T00221712', 'T00286503', 'T00021710']",Incorrect discounts produce inaccurate net revenue.
+Gross amount calculation mismatch,400,"['T00036009', 'T00064840', 'T00112888', 'T00238938', 'T00259442']",Gross revenue may not reconcile with quantity and price.
+Net amount calculation mismatch,600,"['T00036009', 'T00061672', 'T00064840', 'T00112888', 'T00128755']",Net revenue may be overstated or understated.
+Invalid payment method,0,[],Payment categories become inconsistent.
+Invalid sales channel,0,[],Channel-level analytics become unreliable.
+Invalid transaction timestamp,150,"['31/31/2026', '31/31/2026', '31/31/2026', '31/31/2026', '31/31/2026']",Invalid dates affect daily and monthly reporting.
+Sales referencing unknown stores,0,[],Sales cannot be reliably assigned to a store.
+Sales referencing unknown products,200,['P99999'],Sales cannot be reliably assigned to a product.
+Sales referencing unknown non-null customers,0,[],Customer analytics may be incomplete.

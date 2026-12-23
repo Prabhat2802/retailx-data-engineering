@@ -1,0 +1,3578 @@
+{
+    "total_files_profiled": 38,
+    "total_rows": 384160,
+    "files": [
+        {
+            "file_name": "customer_activity.jsonl",
+            "file_type": ".jsonl",
+            "row_count": 20000,
+            "column_count": 6,
+            "duplicate_rows": 0
+        },
+        {
+            "file_name": "customers.csv",
+            "file_type": ".csv",
+            "row_count": 12000,
+            "column_count": 6,
+            "duplicate_rows": 0
+        },
+        {
+            "file_name": "inventory_movements.csv",
+            "file_type": ".csv",
+            "row_count": 50000,
+            "column_count": 7,
+            "duplicate_rows": 0
+        },
+        {
+            "file_name": "products.csv",
+            "file_type": ".csv",
+            "row_count": 1200,
+            "column_count": 6,
+            "duplicate_rows": 0
+        },
+        {
+            "file_name": "products_update_20261016.csv",
+            "file_type": ".csv",
+            "row_count": 180,
+            "column_count": 7,
+            "duplicate_rows": 0
+        },
+        {
+            "file_name": "sales_2026-10-01.csv",
+            "file_type": ".csv",
+            "row_count": 9850,
+            "column_count": 12,
+            "duplicate_rows": 14
+        },
+        {
+            "file_name": "sales_2026-10-02.csv",
+            "file_type": ".csv",
+            "row_count": 9907,
+            "column_count": 12,
+            "duplicate_rows": 17
+        },
+        {
+            "file_name": "sales_2026-10-03.csv",
+            "file_type": ".csv",
+            "row_count": 9914,
+            "column_count": 12,
+            "duplicate_rows": 20
+        },
+        {
+            "file_name": "sales_2026-10-04.csv",
+            "file_type": ".csv",
+            "row_count": 9933,
+            "column_count": 12,
+            "duplicate_rows": 19
+        },
+        {
+            "file_name": "sales_2026-10-05.csv",
+            "file_type": ".csv",
+            "row_count": 10031,
+            "column_count": 12,
+            "duplicate_rows": 20
+        },
+        {
+            "file_name": "sales_2026-10-06.csv",
+            "file_type": ".csv",
+            "row_count": 10199,
+            "column_count": 12,
+            "duplicate_rows": 18
+        },
+        {
+            "file_name": "sales_2026-10-07.csv",
+            "file_type": ".csv",
+            "row_count": 10087,
+            "column_count": 12,
+            "duplicate_rows": 21
+        },
+        {
+            "file_name": "sales_2026-10-08.csv",
+            "file_type": ".csv",
+            "row_count": 9931,
+            "column_count": 12,
+            "duplicate_rows": 21
+        },
+        {
+            "file_name": "sales_2026-10-09.csv",
+            "file_type": ".csv",
+            "row_count": 10041,
+            "column_count": 12,
+            "duplicate_rows": 18
+        },
+        {
+            "file_name": "sales_2026-10-10.csv",
+            "file_type": ".csv",
+            "row_count": 10014,
+            "column_count": 12,
+            "duplicate_rows": 15
+        },
+        {
+            "file_name": "sales_2026-10-11.csv",
+            "file_type": ".csv",
+            "row_count": 10038,
+            "column_count": 12,
+            "duplicate_rows": 17
+        },
+        {
+            "file_name": "sales_2026-10-12.csv",
+            "file_type": ".csv",
+            "row_count": 10099,
+            "column_count": 12,
+            "duplicate_rows": 14
+        },
+        {
+            "file_name": "sales_2026-10-13.csv",
+            "file_type": ".csv",
+            "row_count": 9965,
+            "column_count": 12,
+            "duplicate_rows": 9
+        },
+        {
+            "file_name": "sales_2026-10-14.csv",
+            "file_type": ".csv",
+            "row_count": 9971,
+            "column_count": 12,
+            "duplicate_rows": 14
+        },
+        {
+            "file_name": "sales_2026-10-15.csv",
+            "file_type": ".csv",
+            "row_count": 10016,
+            "column_count": 12,
+            "duplicate_rows": 12
+        },
+        {
+            "file_name": "sales_2026-10-16.csv",
+            "file_type": ".csv",
+            "row_count": 10060,
+            "column_count": 12,
+            "duplicate_rows": 13
+        },
+        {
+            "file_name": "sales_2026-10-17.csv",
+            "file_type": ".csv",
+            "row_count": 10033,
+            "column_count": 12,
+            "duplicate_rows": 15
+        },
+        {
+            "file_name": "sales_2026-10-18.csv",
+            "file_type": ".csv",
+            "row_count": 10016,
+            "column_count": 12,
+            "duplicate_rows": 15
+        },
+        {
+            "file_name": "sales_2026-10-19.csv",
+            "file_type": ".csv",
+            "row_count": 10081,
+            "column_count": 12,
+            "duplicate_rows": 18
+        },
+        {
+            "file_name": "sales_2026-10-20.csv",
+            "file_type": ".csv",
+            "row_count": 10080,
+            "column_count": 12,
+            "duplicate_rows": 21
+        },
+        {
+            "file_name": "sales_2026-10-21.csv",
+            "file_type": ".csv",
+            "row_count": 9941,
+            "column_count": 12,
+            "duplicate_rows": 14
+        },
+        {
+            "file_name": "sales_2026-10-22.csv",
+            "file_type": ".csv",
+            "row_count": 9941,
+            "column_count": 12,
+            "duplicate_rows": 16
+        },
+        {
+            "file_name": "sales_2026-10-23.csv",
+            "file_type": ".csv",
+            "row_count": 10003,
+            "column_count": 12,
+            "duplicate_rows": 23
+        },
+        {
+            "file_name": "sales_2026-10-24.csv",
+            "file_type": ".csv",
+            "row_count": 10126,
+            "column_count": 12,
+            "duplicate_rows": 13
+        },
+        {
+            "file_name": "sales_2026-10-25.csv",
+            "file_type": ".csv",
+            "row_count": 10089,
+            "column_count": 12,
+            "duplicate_rows": 13
+        },
+        {
+            "file_name": "sales_2026-10-26.csv",
+            "file_type": ".csv",
+            "row_count": 9970,
+            "column_count": 12,
+            "duplicate_rows": 19
+        },
+        {
+            "file_name": "sales_2026-10-27.csv",
+            "file_type": ".csv",
+            "row_count": 10057,
+            "column_count": 12,
+            "duplicate_rows": 12
+        },
+        {
+            "file_name": "sales_2026-10-28.csv",
+            "file_type": ".csv",
+            "row_count": 9892,
+            "column_count": 12,
+            "duplicate_rows": 20
+        },
+        {
+            "file_name": "sales_2026-10-29.csv",
+            "file_type": ".csv",
+            "row_count": 10020,
+            "column_count": 12,
+            "duplicate_rows": 16
+        },
+        {
+            "file_name": "sales_2026-10-30.csv",
+            "file_type": ".csv",
+            "row_count": 10045,
+            "column_count": 12,
+            "duplicate_rows": 16
+        },
+        {
+            "file_name": "sales_31-31-2026.csv",
+            "file_type": ".csv",
+            "row_count": 150,
+            "column_count": 12,
+            "duplicate_rows": 0
+        },
+        {
+            "file_name": "stores.csv",
+            "file_type": ".csv",
+            "row_count": 30,
+            "column_count": 5,
+            "duplicate_rows": 0
+        },
+        {
+            "file_name": "suppliers.csv",
+            "file_type": ".csv",
+            "row_count": 250,
+            "column_count": 4,
+            "duplicate_rows": 0
+        }
+    ],
+    "columns": [
+        {
+            "file_name": "customer_activity.jsonl",
+            "column_name": "event_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 20000
+        },
+        {
+            "file_name": "customer_activity.jsonl",
+            "column_name": "event_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 16010
+        },
+        {
+            "file_name": "customer_activity.jsonl",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 9723
+        },
+        {
+            "file_name": "customer_activity.jsonl",
+            "column_name": "event_type",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "customer_activity.jsonl",
+            "column_name": "device",
+            "data_type": "object",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 9
+        },
+        {
+            "file_name": "customer_activity.jsonl",
+            "column_name": "context",
+            "data_type": "object",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "customers.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 12000
+        },
+        {
+            "file_name": "customers.csv",
+            "column_name": "customer_name",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 12000
+        },
+        {
+            "file_name": "customers.csv",
+            "column_name": "city",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "customers.csv",
+            "column_name": "segment",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "customers.csv",
+            "column_name": "signup_date",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1698
+        },
+        {
+            "file_name": "customers.csv",
+            "column_name": "email",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 12000
+        },
+        {
+            "file_name": "inventory_movements.csv",
+            "column_name": "movement_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 50000
+        },
+        {
+            "file_name": "inventory_movements.csv",
+            "column_name": "movement_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "inventory_movements.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "inventory_movements.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1200
+        },
+        {
+            "file_name": "inventory_movements.csv",
+            "column_name": "movement_type",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "inventory_movements.csv",
+            "column_name": "quantity_delta",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 71
+        },
+        {
+            "file_name": "inventory_movements.csv",
+            "column_name": "reference_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 50000
+        },
+        {
+            "file_name": "products.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1200
+        },
+        {
+            "file_name": "products.csv",
+            "column_name": "product_name",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1200
+        },
+        {
+            "file_name": "products.csv",
+            "column_name": "category",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "products.csv",
+            "column_name": "unit_cost",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1198
+        },
+        {
+            "file_name": "products.csv",
+            "column_name": "list_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1199
+        },
+        {
+            "file_name": "products.csv",
+            "column_name": "supplier_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 248
+        },
+        {
+            "file_name": "products_update_20261016.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 180
+        },
+        {
+            "file_name": "products_update_20261016.csv",
+            "column_name": "product_name",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 180
+        },
+        {
+            "file_name": "products_update_20261016.csv",
+            "column_name": "category",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "products_update_20261016.csv",
+            "column_name": "unit_cost",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 180
+        },
+        {
+            "file_name": "products_update_20261016.csv",
+            "column_name": "list_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 180
+        },
+        {
+            "file_name": "products_update_20261016.csv",
+            "column_name": "supplier_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 130
+        },
+        {
+            "file_name": "products_update_20261016.csv",
+            "column_name": "effective_from",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1
+        },
+        {
+            "file_name": "sales_2026-10-01.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 9836
+        },
+        {
+            "file_name": "sales_2026-10-01.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 840
+        },
+        {
+            "file_name": "sales_2026-10-01.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_2026-10-01.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 9,
+            "null_percentage": 0.09,
+            "distinct_values": 6701
+        },
+        {
+            "file_name": "sales_2026-10-01.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1201
+        },
+        {
+            "file_name": "sales_2026-10-01.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7
+        },
+        {
+            "file_name": "sales_2026-10-01.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1203
+        },
+        {
+            "file_name": "sales_2026-10-01.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-01.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_2026-10-01.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_2026-10-01.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4797
+        },
+        {
+            "file_name": "sales_2026-10-01.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7811
+        },
+        {
+            "file_name": "sales_2026-10-02.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 9889
+        },
+        {
+            "file_name": "sales_2026-10-02.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 840
+        },
+        {
+            "file_name": "sales_2026-10-02.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_2026-10-02.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 6,
+            "null_percentage": 0.06,
+            "distinct_values": 6720
+        },
+        {
+            "file_name": "sales_2026-10-02.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1201
+        },
+        {
+            "file_name": "sales_2026-10-02.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 8
+        },
+        {
+            "file_name": "sales_2026-10-02.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1203
+        },
+        {
+            "file_name": "sales_2026-10-02.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-02.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_2026-10-02.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_2026-10-02.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4829
+        },
+        {
+            "file_name": "sales_2026-10-02.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7812
+        },
+        {
+            "file_name": "sales_2026-10-03.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 9893
+        },
+        {
+            "file_name": "sales_2026-10-03.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 840
+        },
+        {
+            "file_name": "sales_2026-10-03.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_2026-10-03.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 9,
+            "null_percentage": 0.09,
+            "distinct_values": 6715
+        },
+        {
+            "file_name": "sales_2026-10-03.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1200
+        },
+        {
+            "file_name": "sales_2026-10-03.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7
+        },
+        {
+            "file_name": "sales_2026-10-03.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1206
+        },
+        {
+            "file_name": "sales_2026-10-03.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-03.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_2026-10-03.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_2026-10-03.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4824
+        },
+        {
+            "file_name": "sales_2026-10-03.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7822
+        },
+        {
+            "file_name": "sales_2026-10-04.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 9914
+        },
+        {
+            "file_name": "sales_2026-10-04.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 840
+        },
+        {
+            "file_name": "sales_2026-10-04.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_2026-10-04.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 8,
+            "null_percentage": 0.08,
+            "distinct_values": 6788
+        },
+        {
+            "file_name": "sales_2026-10-04.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1200
+        },
+        {
+            "file_name": "sales_2026-10-04.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-04.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1206
+        },
+        {
+            "file_name": "sales_2026-10-04.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-04.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_2026-10-04.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_2026-10-04.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4847
+        },
+        {
+            "file_name": "sales_2026-10-04.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7844
+        },
+        {
+            "file_name": "sales_2026-10-05.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 10011
+        },
+        {
+            "file_name": "sales_2026-10-05.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 840
+        },
+        {
+            "file_name": "sales_2026-10-05.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_2026-10-05.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 7,
+            "null_percentage": 0.07,
+            "distinct_values": 6788
+        },
+        {
+            "file_name": "sales_2026-10-05.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1201
+        },
+        {
+            "file_name": "sales_2026-10-05.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7
+        },
+        {
+            "file_name": "sales_2026-10-05.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1208
+        },
+        {
+            "file_name": "sales_2026-10-05.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-05.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_2026-10-05.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_2026-10-05.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4860
+        },
+        {
+            "file_name": "sales_2026-10-05.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7867
+        },
+        {
+            "file_name": "sales_2026-10-06.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 10181
+        },
+        {
+            "file_name": "sales_2026-10-06.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 840
+        },
+        {
+            "file_name": "sales_2026-10-06.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_2026-10-06.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 6,
+            "null_percentage": 0.06,
+            "distinct_values": 6841
+        },
+        {
+            "file_name": "sales_2026-10-06.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1201
+        },
+        {
+            "file_name": "sales_2026-10-06.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7
+        },
+        {
+            "file_name": "sales_2026-10-06.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1208
+        },
+        {
+            "file_name": "sales_2026-10-06.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-06.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_2026-10-06.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_2026-10-06.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4864
+        },
+        {
+            "file_name": "sales_2026-10-06.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7946
+        },
+        {
+            "file_name": "sales_2026-10-07.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 10065
+        },
+        {
+            "file_name": "sales_2026-10-07.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 840
+        },
+        {
+            "file_name": "sales_2026-10-07.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_2026-10-07.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 9,
+            "null_percentage": 0.09,
+            "distinct_values": 6783
+        },
+        {
+            "file_name": "sales_2026-10-07.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1201
+        },
+        {
+            "file_name": "sales_2026-10-07.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 8
+        },
+        {
+            "file_name": "sales_2026-10-07.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1207
+        },
+        {
+            "file_name": "sales_2026-10-07.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-07.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_2026-10-07.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_2026-10-07.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4884
+        },
+        {
+            "file_name": "sales_2026-10-07.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7908
+        },
+        {
+            "file_name": "sales_2026-10-08.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 9910
+        },
+        {
+            "file_name": "sales_2026-10-08.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 840
+        },
+        {
+            "file_name": "sales_2026-10-08.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_2026-10-08.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 7,
+            "null_percentage": 0.07,
+            "distinct_values": 6675
+        },
+        {
+            "file_name": "sales_2026-10-08.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1201
+        },
+        {
+            "file_name": "sales_2026-10-08.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7
+        },
+        {
+            "file_name": "sales_2026-10-08.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1204
+        },
+        {
+            "file_name": "sales_2026-10-08.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-08.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_2026-10-08.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_2026-10-08.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4838
+        },
+        {
+            "file_name": "sales_2026-10-08.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7883
+        },
+        {
+            "file_name": "sales_2026-10-09.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 10023
+        },
+        {
+            "file_name": "sales_2026-10-09.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 840
+        },
+        {
+            "file_name": "sales_2026-10-09.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_2026-10-09.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 15,
+            "null_percentage": 0.15,
+            "distinct_values": 6791
+        },
+        {
+            "file_name": "sales_2026-10-09.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1201
+        },
+        {
+            "file_name": "sales_2026-10-09.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7
+        },
+        {
+            "file_name": "sales_2026-10-09.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1206
+        },
+        {
+            "file_name": "sales_2026-10-09.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-09.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_2026-10-09.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_2026-10-09.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4867
+        },
+        {
+            "file_name": "sales_2026-10-09.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7918
+        },
+        {
+            "file_name": "sales_2026-10-10.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 9999
+        },
+        {
+            "file_name": "sales_2026-10-10.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 840
+        },
+        {
+            "file_name": "sales_2026-10-10.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_2026-10-10.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 9,
+            "null_percentage": 0.09,
+            "distinct_values": 6811
+        },
+        {
+            "file_name": "sales_2026-10-10.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1201
+        },
+        {
+            "file_name": "sales_2026-10-10.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 8
+        },
+        {
+            "file_name": "sales_2026-10-10.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1205
+        },
+        {
+            "file_name": "sales_2026-10-10.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-10.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_2026-10-10.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_2026-10-10.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4855
+        },
+        {
+            "file_name": "sales_2026-10-10.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7906
+        },
+        {
+            "file_name": "sales_2026-10-11.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 10021
+        },
+        {
+            "file_name": "sales_2026-10-11.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 840
+        },
+        {
+            "file_name": "sales_2026-10-11.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_2026-10-11.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 9,
+            "null_percentage": 0.09,
+            "distinct_values": 6789
+        },
+        {
+            "file_name": "sales_2026-10-11.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1201
+        },
+        {
+            "file_name": "sales_2026-10-11.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 8
+        },
+        {
+            "file_name": "sales_2026-10-11.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1203
+        },
+        {
+            "file_name": "sales_2026-10-11.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-11.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_2026-10-11.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_2026-10-11.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4855
+        },
+        {
+            "file_name": "sales_2026-10-11.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7874
+        },
+        {
+            "file_name": "sales_2026-10-12.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 10085
+        },
+        {
+            "file_name": "sales_2026-10-12.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 840
+        },
+        {
+            "file_name": "sales_2026-10-12.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_2026-10-12.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 8,
+            "null_percentage": 0.08,
+            "distinct_values": 6857
+        },
+        {
+            "file_name": "sales_2026-10-12.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1201
+        },
+        {
+            "file_name": "sales_2026-10-12.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 8
+        },
+        {
+            "file_name": "sales_2026-10-12.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1205
+        },
+        {
+            "file_name": "sales_2026-10-12.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-12.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_2026-10-12.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_2026-10-12.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4908
+        },
+        {
+            "file_name": "sales_2026-10-12.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 8002
+        },
+        {
+            "file_name": "sales_2026-10-13.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 9956
+        },
+        {
+            "file_name": "sales_2026-10-13.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 840
+        },
+        {
+            "file_name": "sales_2026-10-13.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_2026-10-13.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 6,
+            "null_percentage": 0.06,
+            "distinct_values": 6814
+        },
+        {
+            "file_name": "sales_2026-10-13.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1201
+        },
+        {
+            "file_name": "sales_2026-10-13.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 8
+        },
+        {
+            "file_name": "sales_2026-10-13.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1208
+        },
+        {
+            "file_name": "sales_2026-10-13.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-13.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_2026-10-13.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_2026-10-13.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4862
+        },
+        {
+            "file_name": "sales_2026-10-13.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7863
+        },
+        {
+            "file_name": "sales_2026-10-14.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 9957
+        },
+        {
+            "file_name": "sales_2026-10-14.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 840
+        },
+        {
+            "file_name": "sales_2026-10-14.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_2026-10-14.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 17,
+            "null_percentage": 0.17,
+            "distinct_values": 6767
+        },
+        {
+            "file_name": "sales_2026-10-14.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1201
+        },
+        {
+            "file_name": "sales_2026-10-14.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 8
+        },
+        {
+            "file_name": "sales_2026-10-14.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1210
+        },
+        {
+            "file_name": "sales_2026-10-14.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-14.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_2026-10-14.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_2026-10-14.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4888
+        },
+        {
+            "file_name": "sales_2026-10-14.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7909
+        },
+        {
+            "file_name": "sales_2026-10-15.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 10004
+        },
+        {
+            "file_name": "sales_2026-10-15.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 840
+        },
+        {
+            "file_name": "sales_2026-10-15.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_2026-10-15.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 6,
+            "null_percentage": 0.06,
+            "distinct_values": 6833
+        },
+        {
+            "file_name": "sales_2026-10-15.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1201
+        },
+        {
+            "file_name": "sales_2026-10-15.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 8
+        },
+        {
+            "file_name": "sales_2026-10-15.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1202
+        },
+        {
+            "file_name": "sales_2026-10-15.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-15.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_2026-10-15.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_2026-10-15.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4857
+        },
+        {
+            "file_name": "sales_2026-10-15.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7947
+        },
+        {
+            "file_name": "sales_2026-10-16.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 10047
+        },
+        {
+            "file_name": "sales_2026-10-16.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 840
+        },
+        {
+            "file_name": "sales_2026-10-16.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_2026-10-16.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 7,
+            "null_percentage": 0.07,
+            "distinct_values": 6847
+        },
+        {
+            "file_name": "sales_2026-10-16.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1201
+        },
+        {
+            "file_name": "sales_2026-10-16.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 8
+        },
+        {
+            "file_name": "sales_2026-10-16.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1204
+        },
+        {
+            "file_name": "sales_2026-10-16.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-16.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_2026-10-16.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_2026-10-16.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4846
+        },
+        {
+            "file_name": "sales_2026-10-16.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7974
+        },
+        {
+            "file_name": "sales_2026-10-17.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 10018
+        },
+        {
+            "file_name": "sales_2026-10-17.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 840
+        },
+        {
+            "file_name": "sales_2026-10-17.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_2026-10-17.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 9,
+            "null_percentage": 0.09,
+            "distinct_values": 6847
+        },
+        {
+            "file_name": "sales_2026-10-17.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1201
+        },
+        {
+            "file_name": "sales_2026-10-17.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 8
+        },
+        {
+            "file_name": "sales_2026-10-17.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1206
+        },
+        {
+            "file_name": "sales_2026-10-17.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-17.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_2026-10-17.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_2026-10-17.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4871
+        },
+        {
+            "file_name": "sales_2026-10-17.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7916
+        },
+        {
+            "file_name": "sales_2026-10-18.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 10001
+        },
+        {
+            "file_name": "sales_2026-10-18.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 840
+        },
+        {
+            "file_name": "sales_2026-10-18.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_2026-10-18.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 6,
+            "null_percentage": 0.06,
+            "distinct_values": 6793
+        },
+        {
+            "file_name": "sales_2026-10-18.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1201
+        },
+        {
+            "file_name": "sales_2026-10-18.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 8
+        },
+        {
+            "file_name": "sales_2026-10-18.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1208
+        },
+        {
+            "file_name": "sales_2026-10-18.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-18.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_2026-10-18.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_2026-10-18.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4850
+        },
+        {
+            "file_name": "sales_2026-10-18.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7857
+        },
+        {
+            "file_name": "sales_2026-10-19.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 10063
+        },
+        {
+            "file_name": "sales_2026-10-19.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 840
+        },
+        {
+            "file_name": "sales_2026-10-19.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_2026-10-19.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 9,
+            "null_percentage": 0.09,
+            "distinct_values": 6768
+        },
+        {
+            "file_name": "sales_2026-10-19.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1200
+        },
+        {
+            "file_name": "sales_2026-10-19.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7
+        },
+        {
+            "file_name": "sales_2026-10-19.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1205
+        },
+        {
+            "file_name": "sales_2026-10-19.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-19.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_2026-10-19.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_2026-10-19.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4894
+        },
+        {
+            "file_name": "sales_2026-10-19.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7926
+        },
+        {
+            "file_name": "sales_2026-10-20.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 10059
+        },
+        {
+            "file_name": "sales_2026-10-20.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 840
+        },
+        {
+            "file_name": "sales_2026-10-20.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_2026-10-20.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 7,
+            "null_percentage": 0.07,
+            "distinct_values": 6837
+        },
+        {
+            "file_name": "sales_2026-10-20.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1201
+        },
+        {
+            "file_name": "sales_2026-10-20.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 8
+        },
+        {
+            "file_name": "sales_2026-10-20.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1205
+        },
+        {
+            "file_name": "sales_2026-10-20.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-20.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_2026-10-20.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_2026-10-20.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4907
+        },
+        {
+            "file_name": "sales_2026-10-20.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7972
+        },
+        {
+            "file_name": "sales_2026-10-21.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 9926
+        },
+        {
+            "file_name": "sales_2026-10-21.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 840
+        },
+        {
+            "file_name": "sales_2026-10-21.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_2026-10-21.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 7,
+            "null_percentage": 0.07,
+            "distinct_values": 6774
+        },
+        {
+            "file_name": "sales_2026-10-21.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1201
+        },
+        {
+            "file_name": "sales_2026-10-21.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7
+        },
+        {
+            "file_name": "sales_2026-10-21.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1205
+        },
+        {
+            "file_name": "sales_2026-10-21.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-21.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_2026-10-21.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_2026-10-21.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4838
+        },
+        {
+            "file_name": "sales_2026-10-21.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7829
+        },
+        {
+            "file_name": "sales_2026-10-22.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 9925
+        },
+        {
+            "file_name": "sales_2026-10-22.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 840
+        },
+        {
+            "file_name": "sales_2026-10-22.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_2026-10-22.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 9,
+            "null_percentage": 0.09,
+            "distinct_values": 6737
+        },
+        {
+            "file_name": "sales_2026-10-22.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1200
+        },
+        {
+            "file_name": "sales_2026-10-22.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 8
+        },
+        {
+            "file_name": "sales_2026-10-22.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1206
+        },
+        {
+            "file_name": "sales_2026-10-22.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-22.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_2026-10-22.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_2026-10-22.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4850
+        },
+        {
+            "file_name": "sales_2026-10-22.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7903
+        },
+        {
+            "file_name": "sales_2026-10-23.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 9980
+        },
+        {
+            "file_name": "sales_2026-10-23.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 840
+        },
+        {
+            "file_name": "sales_2026-10-23.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_2026-10-23.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 12,
+            "null_percentage": 0.12,
+            "distinct_values": 6772
+        },
+        {
+            "file_name": "sales_2026-10-23.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1200
+        },
+        {
+            "file_name": "sales_2026-10-23.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 8
+        },
+        {
+            "file_name": "sales_2026-10-23.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1205
+        },
+        {
+            "file_name": "sales_2026-10-23.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-23.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_2026-10-23.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_2026-10-23.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4860
+        },
+        {
+            "file_name": "sales_2026-10-23.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7914
+        },
+        {
+            "file_name": "sales_2026-10-24.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 10113
+        },
+        {
+            "file_name": "sales_2026-10-24.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 840
+        },
+        {
+            "file_name": "sales_2026-10-24.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_2026-10-24.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 12,
+            "null_percentage": 0.12,
+            "distinct_values": 6814
+        },
+        {
+            "file_name": "sales_2026-10-24.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1200
+        },
+        {
+            "file_name": "sales_2026-10-24.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 8
+        },
+        {
+            "file_name": "sales_2026-10-24.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1200
+        },
+        {
+            "file_name": "sales_2026-10-24.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-24.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_2026-10-24.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_2026-10-24.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4842
+        },
+        {
+            "file_name": "sales_2026-10-24.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7914
+        },
+        {
+            "file_name": "sales_2026-10-25.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 10076
+        },
+        {
+            "file_name": "sales_2026-10-25.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 840
+        },
+        {
+            "file_name": "sales_2026-10-25.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_2026-10-25.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 6,
+            "null_percentage": 0.06,
+            "distinct_values": 6809
+        },
+        {
+            "file_name": "sales_2026-10-25.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1201
+        },
+        {
+            "file_name": "sales_2026-10-25.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7
+        },
+        {
+            "file_name": "sales_2026-10-25.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1209
+        },
+        {
+            "file_name": "sales_2026-10-25.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-25.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_2026-10-25.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_2026-10-25.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4882
+        },
+        {
+            "file_name": "sales_2026-10-25.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7937
+        },
+        {
+            "file_name": "sales_2026-10-26.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 9951
+        },
+        {
+            "file_name": "sales_2026-10-26.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 840
+        },
+        {
+            "file_name": "sales_2026-10-26.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_2026-10-26.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 10,
+            "null_percentage": 0.1,
+            "distinct_values": 6748
+        },
+        {
+            "file_name": "sales_2026-10-26.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1201
+        },
+        {
+            "file_name": "sales_2026-10-26.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7
+        },
+        {
+            "file_name": "sales_2026-10-26.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1207
+        },
+        {
+            "file_name": "sales_2026-10-26.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-26.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_2026-10-26.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_2026-10-26.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4847
+        },
+        {
+            "file_name": "sales_2026-10-26.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7907
+        },
+        {
+            "file_name": "sales_2026-10-27.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 10045
+        },
+        {
+            "file_name": "sales_2026-10-27.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 840
+        },
+        {
+            "file_name": "sales_2026-10-27.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_2026-10-27.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 2,
+            "null_percentage": 0.02,
+            "distinct_values": 6824
+        },
+        {
+            "file_name": "sales_2026-10-27.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1200
+        },
+        {
+            "file_name": "sales_2026-10-27.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 8
+        },
+        {
+            "file_name": "sales_2026-10-27.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1205
+        },
+        {
+            "file_name": "sales_2026-10-27.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-27.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_2026-10-27.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_2026-10-27.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4824
+        },
+        {
+            "file_name": "sales_2026-10-27.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7882
+        },
+        {
+            "file_name": "sales_2026-10-28.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 9871
+        },
+        {
+            "file_name": "sales_2026-10-28.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 840
+        },
+        {
+            "file_name": "sales_2026-10-28.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_2026-10-28.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 4,
+            "null_percentage": 0.04,
+            "distinct_values": 6738
+        },
+        {
+            "file_name": "sales_2026-10-28.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1200
+        },
+        {
+            "file_name": "sales_2026-10-28.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7
+        },
+        {
+            "file_name": "sales_2026-10-28.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1201
+        },
+        {
+            "file_name": "sales_2026-10-28.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-28.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_2026-10-28.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_2026-10-28.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4780
+        },
+        {
+            "file_name": "sales_2026-10-28.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7831
+        },
+        {
+            "file_name": "sales_2026-10-29.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 10004
+        },
+        {
+            "file_name": "sales_2026-10-29.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 840
+        },
+        {
+            "file_name": "sales_2026-10-29.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_2026-10-29.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 13,
+            "null_percentage": 0.13,
+            "distinct_values": 6816
+        },
+        {
+            "file_name": "sales_2026-10-29.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1201
+        },
+        {
+            "file_name": "sales_2026-10-29.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7
+        },
+        {
+            "file_name": "sales_2026-10-29.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1205
+        },
+        {
+            "file_name": "sales_2026-10-29.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-29.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_2026-10-29.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_2026-10-29.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4915
+        },
+        {
+            "file_name": "sales_2026-10-29.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7871
+        },
+        {
+            "file_name": "sales_2026-10-30.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 10029
+        },
+        {
+            "file_name": "sales_2026-10-30.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 840
+        },
+        {
+            "file_name": "sales_2026-10-30.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_2026-10-30.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 6,
+            "null_percentage": 0.06,
+            "distinct_values": 6766
+        },
+        {
+            "file_name": "sales_2026-10-30.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1201
+        },
+        {
+            "file_name": "sales_2026-10-30.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 8
+        },
+        {
+            "file_name": "sales_2026-10-30.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1206
+        },
+        {
+            "file_name": "sales_2026-10-30.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "sales_2026-10-30.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_2026-10-30.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_2026-10-30.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4869
+        },
+        {
+            "file_name": "sales_2026-10-30.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 7875
+        },
+        {
+            "file_name": "sales_31-31-2026.csv",
+            "column_name": "transaction_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 150
+        },
+        {
+            "file_name": "sales_31-31-2026.csv",
+            "column_name": "transaction_ts",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 1
+        },
+        {
+            "file_name": "sales_31-31-2026.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "sales_31-31-2026.csv",
+            "column_name": "customer_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 150
+        },
+        {
+            "file_name": "sales_31-31-2026.csv",
+            "column_name": "product_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 143
+        },
+        {
+            "file_name": "sales_31-31-2026.csv",
+            "column_name": "quantity",
+            "data_type": "int64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 5
+        },
+        {
+            "file_name": "sales_31-31-2026.csv",
+            "column_name": "unit_price",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 143
+        },
+        {
+            "file_name": "sales_31-31-2026.csv",
+            "column_name": "discount_pct",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 5
+        },
+        {
+            "file_name": "sales_31-31-2026.csv",
+            "column_name": "payment_method",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 4
+        },
+        {
+            "file_name": "sales_31-31-2026.csv",
+            "column_name": "channel",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "sales_31-31-2026.csv",
+            "column_name": "gross_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 148
+        },
+        {
+            "file_name": "sales_31-31-2026.csv",
+            "column_name": "net_amount",
+            "data_type": "float64",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 150
+        },
+        {
+            "file_name": "stores.csv",
+            "column_name": "store_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "stores.csv",
+            "column_name": "store_name",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "stores.csv",
+            "column_name": "city",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "stores.csv",
+            "column_name": "region",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        },
+        {
+            "file_name": "stores.csv",
+            "column_name": "open_date",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 30
+        },
+        {
+            "file_name": "suppliers.csv",
+            "column_name": "supplier_id",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 250
+        },
+        {
+            "file_name": "suppliers.csv",
+            "column_name": "supplier_name",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 250
+        },
+        {
+            "file_name": "suppliers.csv",
+            "column_name": "supplier_city",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 6
+        },
+        {
+            "file_name": "suppliers.csv",
+            "column_name": "risk_tier",
+            "data_type": "str",
+            "null_count": 0,
+            "null_percentage": 0.0,
+            "distinct_values": 3
+        }
+    ]
+}
