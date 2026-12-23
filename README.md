@@ -144,3 +144,35 @@ Build a reliable and auditable retail data engineering pipeline with data qualit
 **Prabhat Verma**
 
 GitHub: [Prabhat2802](https://github.com/Prabhat2802)
+
+## AWS Cloud Data Engineering Implementation
+
+### AWS Services
+- Amazon S3 – Raw and curated data storage.
+- AWS Glue – Data catalog and crawlers.
+- Amazon Athena – Serverless SQL analytics.
+- Parquet + Snappy – Curated storage format.
+
+### Data Pipeline
+1. Uploaded source CSV and JSONL files to Amazon S3.
+2. Created Glue database `retailx_db` and crawlers.
+3. Catalogued raw sales and reference datasets.
+4. Cleaned sales data using Athena SQL.
+5. Stored curated data in Parquet format.
+6. Created analytics queries for business insights.
+
+### Data Quality Results
+- Raw sales records: 300,500
+- Final curated sales records: 299,254
+- Duplicate transaction IDs removed.
+- Invalid quantities, prices, discounts and timestamps filtered.
+- Product reference data: 1,200 rows.
+
+### Business Analytics
+- Top revenue category: Electronics
+- Highest transaction volume channel: Store
+- Highest average order value: Mobile
+- October 2026 revenue: 2.143 billion
+
+### Analytics SQL
+See `sql/athena/retailx_analytics.sql`.
